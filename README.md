@@ -3,3 +3,7 @@ Kitap Takip Sistemi, sanal bir kütüphanenin içerdiği kitapların isim, yazar
 
 # Proje Yapısı
 MS SQL, EF CORE, LINQ
+
+# Proje Planı
+Başlangıç: Mart 2026
+Bitiş: Haziran 2026
